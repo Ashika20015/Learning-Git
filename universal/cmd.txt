@@ -1,0 +1,2 @@
+cd : is used to change current directory.
+ls : is used to list items of current directory.
